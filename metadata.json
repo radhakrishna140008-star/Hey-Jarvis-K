@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Core",
+  "description": "Futuristic holographic voice assistant with real-time device diagnostics, smart memory, biometric command guard, smart home webhook control, media editing, and encrypted local logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

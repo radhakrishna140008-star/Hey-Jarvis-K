@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Jarvis Core</string>
+    <string name="notification_listener_label">Jarvis Comms &amp; Alerts Bridge</string>
+    <string name="tab_core">Core</string>
+    <string name="tab_systems">Systems</string>
+    <string name="tab_comms">Comms</string>
+    <string name="tab_studio">Studio</string>
+    <string name="tab_vault">Vault</string>
+    <string name="biometric_prompt_title">Jarvis Biometric Authorization</string>
+    <string name="biometric_prompt_subtitle">Verify identity to execute protected command</string>
+    <string name="voice_hint">Speak or type a command…</string>
+    <string name="wake_word_default">Hey Jarvis</string>
+</resources>
